@@ -16,7 +16,7 @@ usando cerca de <b>0,2 MB de RAM</b>.
 </p>
 
 <p align="center">
-<img src="res/screenshot-fork.png" width="440" alt="Cartão ao passar o mouse: Redragon M719 Invader Pro, 30%, receptor 2.4 GHz, carregando, gráfico das últimas 24 horas; na barra de tarefas, mouse 30% carregando e fone 55%">
+<img src="res/screenshot-fork.png" width="480" alt="Cartão Dispositivos conectados: Redragon M719 Invader Pro 60% e HyperX Cloud Stinger Core Wireless 80%, ambos pelo receptor 2.4 GHz; na barra de tarefas, mouse 60% e fone 80%">
 </p>
 
 > [!NOTE]
